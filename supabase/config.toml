@@ -1,0 +1,6 @@
+# Supabase 本地/部署配置
+project_id = "your-project-ref"
+
+[functions.nightly-brief]
+# pg_cron 使用 CRON_SECRET_TOKEN 鉴权，关闭默认 JWT 校验
+verify_jwt = false
